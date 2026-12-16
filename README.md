@@ -85,7 +85,7 @@ jobs:
 name: Conventional PRs
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - reopened
